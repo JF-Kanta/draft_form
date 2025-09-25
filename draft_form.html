@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Words</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 20px 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 350px;
+      position: relative;
+    }
+
+    .form-container h2 {
+      margin: 0 0 15px 0;
+      font-size: 20px;
+    }
+
+    .info-btn {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #eee;
+      border: none;
+      border-radius: 50%;
+      width: 25px;
+      height: 25px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 14px;
+    }
+
+    .form-group input, 
+    .form-group select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .article-options {
+      display: flex;
+      gap: 10px;
+    }
+
+    .article-options label {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .image-upload {
+      border: 2px dashed #ccc;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      cursor: pointer;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .submit-btn {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background: #4a90e2;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background: #357abd;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Custom Words</h2>
+    <button class="info-btn">i</button>
+
+    <form>
+      <div class="form-group">
+        <label for="english">English</label>
+        <input type="text" id="english" name="english">
+      </div>
+
+      <div class="form-group">
+        <label for="swedish">Swedish</label>
+        <input type="text" id="swedish" name="swedish">
+      </div>
+
+      <div class="form-group">
+        <label>Article</label>
+        <div class="article-options">
+          <label><input type="radio" name="article" value="en"> en</label>
+          <label><input type="radio" name="article" value="ett"> ett</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="literal">Literal</label>
+        <input type="text" id="literal" name="literal">
+      </div>
+
+      <div class="form-group">
+        <label for="category">Category</label>
+        <select id="category" name="category">
+          <option value="">Select a category</option>
+          <option value="noun">Noun</option>
+          <option value="verb">Verb</option>
+          <option value="adjective">Adjective</option>
+          <option value="number">Number</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Image</label>
+        <div class="image-upload">
+          + Upload Image
+        </div>
+      </div>
+
+      <button class="submit-btn">Add Word</button>
+    </form>
+  </div>
+</body>
+</html>
